@@ -5,7 +5,7 @@ import { Stamp, ArrowLeft, AlertCircle, KeyRound } from "lucide-react";
 
 import { useSession, updatePassword } from "@/lib/auth";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import { PasswordInput } from "@/components/ui/password-input";
 import { Label } from "@/components/ui/label";
 
 export const Route = createFileRoute("/nueva-clave")({
@@ -113,8 +113,7 @@ function NuevaClavePage() {
               <form onSubmit={submit} className="mt-5 grid gap-3">
                 <div className="grid gap-1.5">
                   <Label>Contraseña nueva</Label>
-                  <Input
-                    type="password"
+                  <PasswordInput
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder="••••••••"
@@ -123,8 +122,7 @@ function NuevaClavePage() {
                 </div>
                 <div className="grid gap-1.5">
                   <Label>Repítela</Label>
-                  <Input
-                    type="password"
+                  <PasswordInput
                     value={confirm}
                     onChange={(e) => setConfirm(e.target.value)}
                     placeholder="••••••••"

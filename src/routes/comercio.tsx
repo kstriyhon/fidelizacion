@@ -54,6 +54,7 @@ import {
 } from "@/lib/loyaltyActions";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { PasswordInput } from "@/components/ui/password-input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import {
@@ -2367,9 +2368,8 @@ function BusinessCredentialsDialog({
 
           <div className="grid gap-1.5">
             <Label htmlFor="biz-password">Contraseña</Label>
-            <Input
+            <PasswordInput
               id="biz-password"
-              type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="••••••••"

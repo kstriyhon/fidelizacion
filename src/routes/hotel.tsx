@@ -41,6 +41,7 @@ import {
 } from "@/lib/hotelActions";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { PasswordInput } from "@/components/ui/password-input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Badge } from "@/components/ui/badge";
@@ -719,9 +720,8 @@ function DialogoCredenciales({ business, onCerrar }: { business: Business; onCer
           </div>
           <div>
             <Label htmlFor="c-pass">Contraseña</Label>
-            <Input
+            <PasswordInput
               id="c-pass"
-              type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               required
